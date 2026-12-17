@@ -19,8 +19,7 @@ const EXPLORE: { n: string; t: string; d: string; href?: string }[] = [
   { href: "/skills/automation/tools", n: "02", t: "Tools", d: "No-code platforms, RPA, browser bots, schedulers, orchestrators, CI/CD, messaging APIs, models and agent frameworks, side by side." },
   { href: "/skills/automation/lab", n: "03", t: "Workflow lab", d: "Build a workflow from nodes and run it on real public data, with retries, branches and a human approval step." },
   { href: "/skills/automation/agents", n: "04", t: "AI agents", d: "How an agent works inside: the loop message by message, its parts, twelve patterns, autonomy levels, a guardrails lab and costs with live model prices." },
-  { href: "/skills/automation/build", n: "05", t: "Build an agent", d: "The actual API calls, tool schemas and MCP, step by step, with the request and response at every turn." },
-  { href: "/skills/automation/prompt", n: "06", t: "Prompt → automation", d: "Describe a task in plain words and watch an AI turn it into a workflow, then run it." },
+  { href: "/skills/automation/prompt", n: "05", t: "Prompt → automation", d: "Describe a task in plain words and watch an AI turn it into a workflow, then run it." },
 ];
 
 export default function AutomationPage() {

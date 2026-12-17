@@ -399,7 +399,7 @@ Slack / Jira         route to the right team`,
 
 // 3. You run it and send the result back; the model continues
 { "role": "tool", "tool_call_id": "call_1", "content": "[{\\"store\\":\\"Sinar\\",\\"total\\":182500}]" }`,
-        note: "Every framework below wraps exactly this exchange. The Build an agent page walks through it live.",
+        note: "Every framework below wraps exactly this exchange.",
       },
       {
         tool: "mcp",

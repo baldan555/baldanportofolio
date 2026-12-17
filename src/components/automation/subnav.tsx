@@ -9,7 +9,6 @@ export const AUTO_MENU: { href: string; label: string; soon?: boolean; lab?: boo
   { href: "/skills/automation/tools", label: "Tools" },
   { href: "/skills/automation/lab", label: "Workflow lab", lab: true },
   { href: "/skills/automation/agents", label: "AI agents" },
-  { href: "/skills/automation/build", label: "Build an agent" },
   { href: "/skills/automation/prompt", label: "Prompt → automation" },
 ];
 

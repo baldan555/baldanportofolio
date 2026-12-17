@@ -46,7 +46,6 @@ const PAGES = [
   "/skills/automation/tools",
   "/skills/automation/lab",
   "/skills/automation/agents",
-  "/skills/automation/build",
   "/skills/automation/prompt",
 ];
 
