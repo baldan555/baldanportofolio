@@ -1,7 +1,8 @@
 "use client";
 
 import { AnimatePresence, motion, useScroll, useSpring } from "framer-motion";
-import { BriefcaseBusiness, Download, House, Layers, Network, Route, UserRound } from "lucide-react";
+import { BriefcaseBusiness, Download, House, Layers, Network, PanelsTopLeft, Route, UserRound } from "lucide-react";
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import { CvPicker, openCvPicker } from "./cv-picker";
 import { Magnetic } from "./cursor";
@@ -76,7 +77,7 @@ export function Nav({ projects }: { projects: string }) {
                 key={l.id}
                 href={`#${l.id}`}
                 aria-label={l.label}
-                className={`relative flex h-9 items-center gap-1.5 rounded-full px-2 text-[13px] font-medium transition-colors sm:px-2.5 ${
+                className={`relative flex h-9 items-center gap-1.5 rounded-full px-2 text-[13px] font-medium transition-colors max-[380px]:px-1.5 sm:px-2.5 ${
                   on ? "text-ink" : "text-ink-2/55 hover:text-ink"
                 }`}
               >
@@ -104,6 +105,30 @@ export function Nav({ projects }: { projects: string }) {
               </a>
             );
           })}
+          {/* a page of its own, not a section: the landing-page collection (/landing), after a thin divider */}
+          <span aria-hidden className="mx-0.5 h-5 w-px bg-ink/10 max-[380px]:mx-0" />
+          <Link
+            href="/landing"
+            aria-label="Landing page collection"
+            data-cursor="Open"
+            className="relative flex h-9 items-center gap-1.5 rounded-full px-2 text-[13px] font-medium text-ink-2/55 transition-colors hover:text-ink max-[380px]:px-1.5 sm:px-2.5"
+          >
+            <PanelsTopLeft className="h-[17px] w-[17px]" strokeWidth={1.7} />
+            <AnimatePresence initial={false}>
+              {expanded && (
+                <motion.span
+                  initial={{ width: 0, opacity: 0 }}
+                  animate={{ width: "auto", opacity: 1 }}
+                  exit={{ width: 0, opacity: 0 }}
+                  transition={{ duration: 0.4, ease }}
+                  className="hidden overflow-hidden whitespace-nowrap xl:block"
+                >
+                  {/* from xl only: with this label too, the bar would run into the CV button at 1024 px */}
+                  Landing pages
+                </motion.span>
+              )}
+            </AnimatePresence>
+          </Link>
         </nav>
 
         {/* the spotlight: glowing edge + breathing halo (.spotlight in globals.css); phones show just the count */}
