@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu · Kala Roastery</title>
+  <meta name="description" content="Menu Kala Roastery: minuman kopi, makanan dari dapur, dan kue. Pesan dari halaman ini, bayar di kasir, ambil di bar." />
+  <meta name="theme-color" content="#faf6ef" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-light">
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand"><span class="brand-mark">KALA</span><span class="brand-sub">ROASTERY</span></a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="index.html" class="nav-link">Beranda</a>
+        <a href="menu.html" class="nav-link active" aria-current="page">Menu</a>
+        <a href="keahlian.html" class="nav-link">Keahlian</a>
+        <a href="ruang.html" class="nav-link">Ruang</a>
+        <a href="profil-rasa.html" class="nav-link">Profil Rasa</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="cart-btn" id="open-cart-btn" aria-label="Buka keranjang pesanan">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+        <button class="btn btn-primary btn-sm" id="open-reserve-btn">Pesan Meja</button>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Buka menu" aria-expanded="false" aria-controls="mobile-drawer"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-nav-links">
+      <a href="index.html" class="mobile-link">Beranda</a>
+      <a href="menu.html" class="mobile-link">Menu</a>
+      <a href="keahlian.html" class="mobile-link">Keahlian</a>
+      <a href="ruang.html" class="mobile-link">Ruang</a>
+      <a href="profil-rasa.html" class="mobile-link">Profil Rasa</a>
+      <button class="btn btn-primary mobile-reserve-trigger">Pesan meja</button>
+    </nav>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <h1>Menu</h1>
+        <p>Klik halaman buku atau geser untuk membaliknya. Pesan dari sini, bayar di kasir, lalu ambil di bar saat nama Anda dipanggil. Harga belum termasuk pajak 10%.</p>
+      </div>
+    </section>
+
+    <section class="book-section">
+      <div class="container">
+        <div class="book-toolbar">
+          <div class="book-tabs" role="tablist" aria-label="Pilih bagian menu">
+            <button class="book-tab active" data-page="0">Sampul</button>
+            <button class="book-tab" data-page="1">Minuman</button>
+            <button class="book-tab" data-page="2">Makanan</button>
+            <button class="book-tab" data-page="3">Kue</button>
+          </div>
+          <span class="book-hint">Tombol panah kiri dan kanan di keyboard juga bisa dipakai.</span>
+        </div>
+
+        <div class="book-stage">
+          <div class="book-3d" id="book-3d">
+            <!-- Lembar 1: sampul | minuman (foto) -->
+            <div class="book-sheet">
+              <div class="sheet-face sheet-front sheet-cover">
+                <div class="cover-ornament"></div>
+                <h2>Kala Roastery</h2>
+                <p>Minuman, makanan, dan kue yang tersedia setiap hari.</p>
+                <div class="cover-ornament"></div>
+                <span class="page-num">Klik untuk membuka</span>
+              </div>
+              <div class="sheet-face sheet-back">
+                <div class="page-header-row">
+                  <h3>Minuman</h3>
+                  <span class="page-num">1</span>
+                </div>
+                <div class="book-photo-card">
+                  <img src="assets/latte-art.jpg" width="1200" height="896" alt="Latte di cangkir keramik" />
+                </div>
+                <p class="book-photo-note">
+                  Espresso memakai biji yang sudah didiamkan 10 sampai 14 hari setelah disangrai. Seduh manual memakai biji yang sedang ada di grinder minggu ini.
+                </p>
+                <span class="page-num">Kala Roastery</span>
+              </div>
+            </div>
+
+            <!-- Lembar 2: daftar minuman | makanan (foto) -->
+            <div class="book-sheet">
+              <div class="sheet-face sheet-front">
+                <div class="page-header-row">
+                  <h3>Daftar minuman</h3>
+                  <span class="page-num">2</span>
+                </div>
+                <div class="book-item-list">
+                  <div class="book-item">
+                    <div>
+                      <h4>Kala Velvet Oat</h4>
+                      <p>Double ristretto, susu oat, gula aren asap</p>
+                    </div>
+                    <div class="book-item-right">
+                      <span class="book-item-price">Rp 46.000</span>
+                      <button class="add-cart-btn" data-name="Kala Velvet Oat" data-price="46000">+ Tambah</button>
+                    </div>
+                  </div>
+                  <div class="book-item">
+                    <div>
+                      <h4>Gayo Pantan Musara V60</h4>
+                      <p>Seduh manual. Melati, blackberry, gula tebu</p>
+                    </div>
+                    <div class="book-item-right">
+                      <span class="book-item-price">Rp 48.000</span>
+                      <button class="add-cart-btn" data-name="Gayo Pantan Musara V60" data-price="48000">+ Tambah</button>
+                    </div>
+                  </div>
+                  <div class="book-item">
+                    <div>
+                      <h4>Yuzu Espresso Tonic</h4>
+                      <p>Espresso Guji, tonik, perasan yuzu, es</p>
+                    </div>
+                    <div class="book-item-right">
+                      <span class="book-item-price">Rp 49.000</span>
+                      <button class="add-cart-btn" data-name="Yuzu Espresso Tonic" data-price="49000">+ Tambah</button>
+                    </div>
+                  </div>
+                </div>
+                <span class="page-num">Makanan di halaman berikutnya</span>
+              </div>
+
+              <div class="sheet-face sheet-back">
+                <div class="page-header-row">
+                  <h3>Makanan</h3>
+                  <span class="page-num">3</span>
+                </div>
+                <div class="book-photo-card">
+                  <img src="assets/food-brunch.jpg" width="1200" height="896" loading="lazy" decoding="async" alt="Smoked beef sourdough tartine di piring hitam" />
+                </div>
+                <p class="book-photo-note">
+                  Sourdough dan brioche kami panggang sendiri setiap pagi. Dapur tutup satu jam sebelum kafe tutup.
+                </p>
+                <span class="page-num">Kala Roastery</span>
+              </div>
+            </div>
+
+            <!-- Lembar 3: daftar makanan | kue (foto) -->
+            <div class="book-sheet">
+              <div class="sheet-face sheet-front">
+                <div class="page-header-row">
+                  <h3>Daftar makanan</h3>
+                  <span class="page-num">4</span>
+                </div>
+                <div class="book-item-list">
+                  <div class="book-item">
+                    <div>
+                      <h4>Smoked Beef Sourdough Tartine</h4>
+                      <p>Sourdough fermentasi 24 jam, daging asap, herb butter</p>
+                    </div>
+                    <div class="book-item-right">
+                      <span class="book-item-price">Rp 72.000</span>
+                      <button class="add-cart-btn" data-name="Smoked Beef Sourdough Tartine" data-price="72000">+ Tambah</button>
+                    </div>
+                  </div>
+                  <div class="book-item">
+                    <div>
+                      <h4>Truffle Egg Brioche</h4>
+                      <p>Brioche panggang, telur orak-arik, minyak truffle</p>
+                    </div>
+                    <div class="book-item-right">
+                      <span class="book-item-price">Rp 65.000</span>
+                      <button class="add-cart-btn" data-name="Truffle Egg Brioche" data-price="65000">+ Tambah</button>
+                    </div>
+                  </div>
+                  <div class="book-item">
+                    <div>
+                      <h4>Roasted Mushroom Flatbread</h4>
+                      <p>Jamur panggang, bawang putih, keju gruyère, thyme</p>
+                    </div>
+                    <div class="book-item-right">
+                      <span class="book-item-price">Rp 68.000</span>
+                      <button class="add-cart-btn" data-name="Roasted Mushroom Flatbread" data-price="68000">+ Tambah</button>
+                    </div>
+                  </div>
+                </div>
+                <span class="page-num">Kue di halaman berikutnya</span>
+              </div>
+
+              <div class="sheet-face sheet-back">
+                <div class="page-header-row">
+                  <h3>Kue</h3>
+                  <span class="page-num">5</span>
+                </div>
+                <div class="book-photo-card">
+                  <img src="assets/pastry-dessert.jpg" width="1200" height="896" loading="lazy" decoding="async" alt="Basque burnt cheesecake dan kouign-amann di piring hitam" />
+                </div>
+                <p class="book-photo-note">
+                  Cheesecake dan kouign-amann biasanya habis sebelum pukul 15.00 di akhir pekan.
+                </p>
+                <span class="page-num">Kala Roastery</span>
+              </div>
+            </div>
+
+            <!-- Lembar 4: daftar kue | sampul belakang -->
+            <div class="book-sheet">
+              <div class="sheet-face sheet-front">
+                <div class="page-header-row">
+                  <h3>Daftar kue</h3>
+                  <span class="page-num">6</span>
+                </div>
+                <div class="book-item-list">
+                  <div class="book-item">
+                    <div>
+                      <h4>Kala Basque Burnt Cheesecake</h4>
+                      <p>Tengahnya lembut, pinggirnya karamel</p>
+                    </div>
+                    <div class="book-item-right">
+                      <span class="book-item-price">Rp 52.000</span>
+                      <button class="add-cart-btn" data-name="Kala Basque Burnt Cheesecake" data-price="52000">+ Tambah</button>
+                    </div>
+                  </div>
+                  <div class="book-item">
+                    <div>
+                      <h4>Kouign-Amann Sea Salt</h4>
+                      <p>Pastry mentega berlapis, garam laut Bali</p>
+                    </div>
+                    <div class="book-item-right">
+                      <span class="book-item-price">Rp 38.000</span>
+                      <button class="add-cart-btn" data-name="Kouign-Amann Sea Salt" data-price="38000">+ Tambah</button>
+                    </div>
+                  </div>
+                  <div class="book-item">
+                    <div>
+                      <h4>Espresso Tiramisu Jar</h4>
+                      <p>Ladyfinger, espresso Toraja, mascarpone</p>
+                    </div>
+                    <div class="book-item-right">
+                      <span class="book-item-price">Rp 54.000</span>
+                      <button class="add-cart-btn" data-name="Espresso Tiramisu Jar" data-price="54000">+ Tambah</button>
+                    </div>
+                  </div>
+                </div>
+                <span class="page-num">Halaman terakhir</span>
+              </div>
+
+              <div class="sheet-face sheet-back sheet-cover">
+                <div class="cover-ornament"></div>
+                <h2>Sudah memilih?</h2>
+                <p>Buka keranjang di kanan atas untuk mengirim pesanan ke bar, lalu bayar di kasir saat mengambil.</p>
+                <div class="cover-ornament"></div>
+                <a href="profil-rasa.html#finder" class="btn btn-ghost btn-sm">Bantu saya memilih kopi</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="book-controls">
+          <button class="book-nav-btn" id="book-prev">← Sebelumnya</button>
+          <span class="book-status" id="book-status">Sampul</span>
+          <button class="book-nav-btn" id="book-next">Berikutnya →</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom">
+      <span>© 2026 Kala Roastery · Jl. Suryo No. 48, Senopati</span>
+      <div class="socials"><a href="index.html">Kembali ke beranda</a></div>
+    </div>
+  </footer>
+
+  <!-- ORDER CART DRAWER & RESERVATION MODAL -->
+  <aside class="drawer-backdrop" id="cart-drawer" aria-hidden="true">
+    <div class="drawer-panel">
+      <div class="drawer-header"><h3>Pesanan Anda</h3><button type="button" class="close-btn" id="close-cart-btn" aria-label="Tutup keranjang">✕</button></div>
+      <div class="drawer-body" id="cart-items"><p class="empty-cart">Belum ada pesanan.</p></div>
+      <div class="drawer-footer">
+        <div class="cart-total-row"><span>Total</span><strong id="cart-total">Rp 0</strong></div>
+        <button class="btn btn-primary btn-full" id="checkout-btn">Kirim pesanan ke bar</button>
+        <span class="form-feedback" id="checkout-feedback" role="status"></span>
+      </div>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="reserve-modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="reserve-modal-title">
+      <button type="button" class="close-btn modal-close" id="close-reserve-btn" aria-label="Tutup reservasi">✕</button>
+      <h3 id="reserve-modal-title">Pesan meja</h3>
+      <p class="modal-sub">Pilih tanggal, jam, dan area. Meja kami tahan 15 menit.</p>
+      <form id="reserve-form" class="reserve-form">
+        <div class="form-group"><label for="res-name">Nama</label><input type="text" id="res-name" autocomplete="name" required /></div>
+        <div class="form-row">
+          <div class="form-group"><label for="res-date">Tanggal</label><input type="date" id="res-date" required /></div>
+          <div class="form-group"><label for="res-time">Jam</label><select id="res-time"><option>09:00 WIB</option><option>13:00 WIB</option><option>16:30 WIB</option><option>19:30 WIB</option></select></div>
+        </div>
+        <div class="form-group"><label for="res-area">Area</label><select id="res-area"><option>Slow Bar Counter (Dekat Barista)</option><option>Meja Kayu Jendela (Tenang &amp; Terang)</option><option>Roastery Viewing Lounge</option><option>Teras Teduh (Outdoor)</option></select></div>
+        <button type="submit" class="btn btn-primary btn-full">Konfirmasi reservasi</button>
+        <div class="form-feedback" id="reserve-feedback" role="status"></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

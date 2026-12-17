@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buat Janji · Nala Praktik Psikologi</title>
+  <meta name="description" content="Pilih layanan, psikolog, dan jam konsultasi di Nala Praktik Psikologi, tatap muka di Kemang Timur atau lewat video call.">
+  <meta name="theme-color" content="#f7f5f0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232e5b4e'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='white' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#isi">Langsung ke isi halaman</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><span class="brand-name">Nala</span><span class="brand-sub">Praktik Psikologi</span></a>
+
+      <nav aria-label="Navigasi utama">
+        <ul class="nav-links">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="layanan.html">Layanan &amp; Tarif</a></li>
+          <li><a href="psikolog.html">Psikolog</a></li>
+          <li><a href="pendekatan.html">Cara Kerja</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="booking.html" class="btn btn--primary btn--sm">Buat janji</a>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+      </div>
+    </div>
+
+    <nav id="mobile-drawer" class="mobile-drawer" aria-label="Navigasi seluler">
+      <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="layanan.html">Layanan &amp; Tarif</a></li>
+          <li><a href="psikolog.html">Psikolog</a></li>
+          <li><a href="pendekatan.html">Cara Kerja</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+      <a href="booking.html" class="btn btn--primary btn--full">Buat janji</a>
+    </nav>
+  </header>
+
+  <main id="isi">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Buat janji</h1>
+        <p>Pilih layanan, psikolog, dan jam yang masih kosong. Tidak ada pembayaran di halaman ini. Admin akan mengirim konfirmasi dan detail pembayaran lewat WhatsApp.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="booking-workspace" class="booking-layout">
+          <form id="booking-form" class="booking-panel" novalidate>
+            <div class="booking-step">
+              <h2><span>1</span>Layanan</h2>
+              <div class="option-grid" id="service-options">
+                <button type="button" class="option-card" aria-pressed="false" data-service="individu" data-name="Konseling individu" data-minutes="60" data-price="450000">
+                  <strong>Konseling individu</strong>
+                  <span>Dewasa 18 tahun ke atas, 60 menit</span>
+                  <span class="option-price">Rp 450.000</span>
+                </button>
+                <button type="button" class="option-card" aria-pressed="false" data-service="pasangan" data-name="Konseling pasangan" data-minutes="75" data-price="650000">
+                  <strong>Konseling pasangan</strong>
+                  <span>Untuk dua orang, 75 menit</span>
+                  <span class="option-price">Rp 650.000</span>
+                </button>
+                <button type="button" class="option-card" aria-pressed="false" data-service="remaja" data-name="Konseling remaja" data-minutes="60" data-price="400000">
+                  <strong>Konseling remaja</strong>
+                  <span>Usia 15–22 tahun, 60 menit</span>
+                  <span class="option-price">Rp 400.000</span>
+                </button>
+                <button type="button" class="option-card" aria-pressed="false" data-service="asesmen" data-name="Asesmen psikologis" data-minutes="120" data-price="850000">
+                  <strong>Asesmen psikologis</strong>
+                  <span>120 menit dan laporan tertulis</span>
+                  <span class="option-price">Rp 850.000</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="booking-step">
+              <h2><span>2</span>Psikolog dan tempat</h2>
+              <div class="option-grid" id="psychologist-options">
+                <button type="button" class="option-card" aria-pressed="false" data-psychologist="rekomendasi">
+                  <strong>Carikan untuk saya</strong>
+                  <span>Admin mencocokkan sesuai kebutuhan</span>
+                </button>
+                <button type="button" class="option-card" aria-pressed="false" data-psychologist="nadia">
+                  <strong>Nadia Larasati</strong>
+                  <span>Senin, Rabu, Jumat</span>
+                </button>
+                <button type="button" class="option-card" aria-pressed="false" data-psychologist="raka">
+                  <strong>Raka Pratama</strong>
+                  <span>Selasa, Kamis, Sabtu</span>
+                </button>
+              </div>
+              <p class="step-note" id="psych-note"></p>
+
+              <div class="mode-toggle" id="mode-options">
+                <button type="button" class="option-card" aria-pressed="false" data-mode="online">
+                  <strong>Video call</strong>
+                  <span>Tautan dikirim di hari sesi</span>
+                </button>
+                <button type="button" class="option-card" aria-pressed="false" data-mode="offline">
+                  <strong>Tatap muka</strong>
+                  <span>Jl. Kemang Timur No. 28B</span>
+                </button>
+              </div>
+              <p class="step-note" id="mode-note"></p>
+            </div>
+
+            <div class="booking-step">
+              <h2><span>3</span>Tanggal dan jam (WIB)</h2>
+              <div class="date-grid" id="date-grid" role="group" aria-label="Pilih tanggal"></div>
+              <div class="slot-grid" id="slot-grid" role="group" aria-label="Pilih jam"></div>
+              <p class="form-note" style="margin-top: 12px;">Jam yang dicoret sudah terisi.</p>
+            </div>
+
+            <div class="booking-step">
+              <h2><span>4</span>Data Anda</h2>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="client-name">Nama lengkap</label>
+                  <input type="text" id="client-name" autocomplete="name" required>
+                </div>
+                <div class="form-field">
+                  <label for="client-age">Usia</label>
+                  <input type="number" id="client-age" min="10" max="100" inputmode="numeric" required>
+                </div>
+                <div class="form-field">
+                  <label for="client-phone">Nomor WhatsApp</label>
+                  <input type="tel" id="client-phone" autocomplete="tel" placeholder="08xx" required>
+                </div>
+                <div class="form-field">
+                  <label for="client-email">Email</label>
+                  <input type="email" id="client-email" autocomplete="email" required>
+                </div>
+                <div class="form-field form-field--full">
+                  <label for="client-history">Pernah ke psikolog sebelumnya?</label>
+                  <select id="client-history">
+                    <option value="Pertama kali">Belum, ini pertama kali</option>
+                    <option value="Pernah">Sudah pernah</option>
+                  </select>
+                </div>
+                <div class="form-field form-field--full">
+                  <label for="client-notes">Apa yang ingin dibahas? (boleh dikosongkan)</label>
+                  <textarea id="client-notes" rows="3"></textarea>
+                  <span class="form-note">Cukup satu atau dua kalimat. Hanya dibaca oleh psikolog yang menangani Anda.</span>
+                </div>
+              </div>
+
+              <label class="checkbox-row">
+                <input type="checkbox" id="consent-check" required>
+                <span>Saya mengerti bahwa Nala bukan layanan darurat, dan saya menyetujui <a href="pendekatan.html#privasi">kebijakan kerahasiaan</a> serta <a href="layanan.html">aturan pindah jadwal</a>.</span>
+              </label>
+
+              <div id="booking-error" class="form-error" role="alert"></div>
+
+              <button type="submit" class="btn btn--primary btn--lg btn--full" style="margin-top: 22px;">Kirim permintaan janji</button>
+            </div>
+          </form>
+
+          <aside class="summary-card" aria-label="Ringkasan janji">
+            <h2>Ringkasan</h2>
+            <dl class="summary-list">
+              <div class="summary-row"><dt>Layanan</dt><dd id="sum-service">-</dd></div>
+              <div class="summary-row"><dt>Durasi</dt><dd id="sum-duration">-</dd></div>
+              <div class="summary-row"><dt>Psikolog</dt><dd id="sum-psychologist">-</dd></div>
+              <div class="summary-row"><dt>Tempat</dt><dd id="sum-mode">-</dd></div>
+              <div class="summary-row"><dt>Tanggal</dt><dd id="sum-date">-</dd></div>
+              <div class="summary-row"><dt>Jam</dt><dd id="sum-time">-</dd></div>
+            </dl>
+            <div class="summary-total">
+              <span>Biaya</span>
+              <strong id="sum-price">-</strong>
+            </div>
+            <p class="form-note">Dibayar setelah admin mengonfirmasi, lewat transfer bank atau QRIS.</p>
+            <p class="form-note">Pindah jadwal gratis sampai 24 jam sebelum sesi.</p>
+          </aside>
+        </div>
+
+        <div id="booking-confirmation" class="booking-confirmation" aria-live="polite" tabindex="-1">
+          <h2>Terima kasih, <span id="conf-name"></span>.</h2>
+          <p>Permintaan janji Anda tercatat dengan kode <strong id="conf-ref"></strong>. Admin akan menghubungi Anda lewat WhatsApp dalam 30 menit pada jam praktik untuk konfirmasi dan pembayaran. Jadwal baru terkunci setelah pembayaran diterima.</p>
+          <p class="note" id="conf-minor" hidden><strong>Klien di bawah 18 tahun:</strong> admin akan mengirim formulir persetujuan untuk ditandatangani orang tua atau wali sebelum sesi pertama.</p>
+          <div class="confirm-box">
+            <dl class="summary-list">
+              <div class="summary-row"><dt>Layanan</dt><dd id="conf-service"></dd></div>
+              <div class="summary-row"><dt>Psikolog</dt><dd id="conf-psychologist"></dd></div>
+              <div class="summary-row"><dt>Tempat</dt><dd id="conf-mode"></dd></div>
+              <div class="summary-row"><dt>Jadwal</dt><dd id="conf-datetime"></dd></div>
+              <div class="summary-row"><dt>Biaya</dt><dd id="conf-price"></dd></div>
+            </dl>
+          </div>
+          <div class="confirm-actions">
+            <button type="button" id="btn-download-ics" class="btn btn--primary">Simpan ke kalender (.ics)</button>
+            <button type="button" id="btn-copy-summary" class="btn btn--secondary">Salin ringkasan</button>
+            <button type="button" id="btn-new-booking" class="btn btn--secondary">Buat janji lain</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="crisis" role="note">
+        <strong>Dalam keadaan darurat?</strong>
+        <p>Nala adalah praktik dengan jadwal, bukan layanan krisis 24 jam. Jika Anda atau orang di dekat Anda dalam bahaya atau berpikir untuk mengakhiri hidup, hubungi <strong>119</strong> (gawat darurat medis) atau <strong>112</strong>, atau datang ke IGD rumah sakit terdekat.</p>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand"><span class="brand-name">Nala</span><span class="brand-sub">Praktik Psikologi</span></a>
+          <p>Praktik psikologi klinis di Kemang Timur, Jakarta Selatan, dan lewat video call.</p>
+        </div>
+
+        <div class="footer-col">
+          <h2>Halaman</h2>
+          <ul>
+            <li><a href="layanan.html">Layanan dan tarif</a></li>
+            <li><a href="psikolog.html">Psikolog</a></li>
+            <li><a href="pendekatan.html">Cara kerja dan FAQ</a></li>
+            <li><a href="pendekatan.html#privasi">Kerahasiaan data</a></li>
+            <li><a href="booking.html">Buat janji</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2>Jam praktik</h2>
+          <ul>
+            <li>Senin–Jumat, 09.00–18.00</li>
+            <li>Sabtu, 09.00–16.00</li>
+            <li>Minggu dan libur nasional tutup</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2>Kontak</h2>
+          <ul>
+            <li>Jl. Kemang Timur No. 28B, Jakarta Selatan</li>
+            <li><a href="https://wa.me/6281200000000">WhatsApp +62 812-0000-0000</a></li>
+            <li><a href="mailto:halo@nalapsikologi.id">halo@nalapsikologi.id</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Nala Praktik Psikologi</span>
+        <span>Seluruh psikolog memiliki SIPP aktif dan terdaftar di HIMPSI.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

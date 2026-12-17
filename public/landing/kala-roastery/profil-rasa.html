@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profil Rasa · Kala Roastery</title>
+  <meta name="description" content="Arti acidity, body, sweetness, dan aftertaste, pengaruh proses pascapanen ke rasa, dan saran minuman sesuai selera Anda." />
+  <meta name="theme-color" content="#0e0c0a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand"><span class="brand-mark">KALA</span><span class="brand-sub">ROASTERY</span></a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="index.html" class="nav-link">Beranda</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="keahlian.html" class="nav-link">Keahlian</a>
+        <a href="ruang.html" class="nav-link">Ruang</a>
+        <a href="profil-rasa.html" class="nav-link active" aria-current="page">Profil Rasa</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="cart-btn" id="open-cart-btn" aria-label="Buka keranjang pesanan">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+        <button class="btn btn-primary btn-sm" id="open-reserve-btn">Pesan Meja</button>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Buka menu" aria-expanded="false" aria-controls="mobile-drawer"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-nav-links">
+      <a href="index.html" class="mobile-link">Beranda</a>
+      <a href="menu.html" class="mobile-link">Menu</a>
+      <a href="keahlian.html" class="mobile-link">Keahlian</a>
+      <a href="ruang.html" class="mobile-link">Ruang</a>
+      <a href="profil-rasa.html" class="mobile-link">Profil Rasa</a>
+      <button class="btn btn-primary mobile-reserve-trigger">Pesan meja</button>
+    </nav>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <h1>Cara membaca rasa kopi</h1>
+        <p>Di kemasan kopi spesialti biasanya tertulis kata seperti acidity, body, dan catatan rasa. Ini artinya, dan cara memakainya untuk memilih kopi yang Anda suka.</p>
+      </div>
+    </section>
+
+    <section class="edu-section">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <h2 class="section-title">Empat istilah yang sering muncul</h2>
+        </div>
+
+        <div class="pillar-grid">
+          <div class="pillar-card">
+            <h4>Acidity</h4>
+            <p>Rasa segar yang membuat kopi terasa hidup, seperti menggigit apel hijau atau jeruk. Bukan asam cuka. Biasanya paling terasa di kopi light roast.</p>
+          </div>
+          <div class="pillar-card">
+            <h4>Body</h4>
+            <p>Seberapa berat kopi terasa di mulut, dari ringan seperti teh sampai tebal seperti susu. Proses natural dan sangrai yang lebih gelap biasanya menambah body.</p>
+          </div>
+          <div class="pillar-card">
+            <h4>Sweetness</h4>
+            <p>Manis yang datang dari biji itu sendiri, tanpa gula. Asalnya dari buah kopi yang dipetik saat matang dan dari gula yang menjadi karamel saat disangrai.</p>
+          </div>
+          <div class="pillar-card">
+            <h4>Aftertaste</h4>
+            <p>Rasa yang tertinggal setelah kopi ditelan. Kopi yang baik meninggalkan rasa yang bersih, misalnya cokelat atau teh hitam, bukan pahit yang membuat mulut kering.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="edu-section">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <h2 class="section-title">Proses pascapanen mengubah rasa</h2>
+          <p class="section-desc">Setelah dipetik, buah kopi diolah dengan cara yang berbeda-beda. Ketiga biji yang sedang ada di bar kami mewakili tiga cara itu.</p>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card">
+            <h3>Washed</h3>
+            <p>Kulit dan daging buah dibuang, biji dicuci, lalu dikeringkan. Rasanya paling bersih dan asamnya paling jelas.</p>
+            <ul class="edu-spec-list">
+              <li><span>Di bar sekarang</span><strong>Gayo Pantan Musara</strong></li>
+            </ul>
+          </article>
+          <article class="edu-card">
+            <h3>Natural</h3>
+            <p>Buah kopi dijemur utuh sampai kering, baru kulitnya dikupas. Rasa buahnya lebih manis dan matang, body-nya lebih tebal.</p>
+            <ul class="edu-spec-list">
+              <li><span>Di bar sekarang</span><strong>Guji Hambela</strong></li>
+            </ul>
+          </article>
+          <article class="edu-card">
+            <h3>Giling basah</h3>
+            <p>Kulit tanduk dikupas saat biji masih basah, cara yang umum di Sumatra dan Sulawesi. Hasilnya body tebal, asam rendah, dan rasa rempah.</p>
+            <ul class="edu-spec-list">
+              <li><span>Di bar sekarang</span><strong>Toraja Sapan</strong></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="finder-section" id="finder">
+      <div class="container">
+        <div class="finder-box">
+          <div class="finder-left">
+            <h2>Belum tahu mau pesan apa?</h2>
+            <p>Pilih rasa yang paling Anda suka. Kami sarankan satu minuman dari bar hari ini.</p>
+
+            <div class="mood-buttons" role="group" aria-label="Pilih rasa">
+              <button class="mood-btn active" data-mood="floral" aria-pressed="true">
+                <strong>Segar dan wangi</strong>
+                <span>Ringan, ada rasa bunga dan jeruk</span>
+              </button>
+              <button class="mood-btn" data-mood="caramel" aria-pressed="false">
+                <strong>Manis dan lembut</strong>
+                <span>Karamel dan kacang, enak dengan susu</span>
+              </button>
+              <button class="mood-btn" data-mood="bold" aria-pressed="false">
+                <strong>Tebal dan pekat</strong>
+                <span>Cokelat hitam dan rempah, tanpa susu</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="finder-result" id="finder-result" aria-live="polite">
+            <span class="result-badge">Saran kami</span>
+            <h3 id="finder-title">Gayo Pantan Musara V60</h3>
+            <p id="finder-desc">
+              Diseduh manual dengan V60 dan air 93°C. Wangi melati di awal, lalu rasa blackberry yang segar. Ringan dan bersih, enak diminum tanpa gula.
+            </p>
+            <div class="finder-meta">
+              <div><span>Cara seduh</span><strong id="finder-method">V60</strong></div>
+              <div><span>Catatan rasa</span><strong id="finder-notes">Melati, blackberry</strong></div>
+            </div>
+            <button class="btn btn-primary" id="finder-add-btn" data-name="Gayo Pantan Musara V60" data-price="48000">
+              Tambah ke pesanan · Rp 48.000
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom">
+      <span>© 2026 Kala Roastery · Jl. Suryo No. 48, Senopati</span>
+      <div class="socials"><a href="menu.html">Buka menu →</a></div>
+    </div>
+  </footer>
+
+  <!-- ORDER CART DRAWER & RESERVATION MODAL -->
+  <aside class="drawer-backdrop" id="cart-drawer" aria-hidden="true">
+    <div class="drawer-panel">
+      <div class="drawer-header"><h3>Pesanan Anda</h3><button type="button" class="close-btn" id="close-cart-btn" aria-label="Tutup keranjang">✕</button></div>
+      <div class="drawer-body" id="cart-items"><p class="empty-cart">Belum ada pesanan.</p></div>
+      <div class="drawer-footer">
+        <div class="cart-total-row"><span>Total</span><strong id="cart-total">Rp 0</strong></div>
+        <button class="btn btn-primary btn-full" id="checkout-btn">Kirim pesanan ke bar</button>
+        <span class="form-feedback" id="checkout-feedback" role="status"></span>
+      </div>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="reserve-modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="reserve-modal-title">
+      <button type="button" class="close-btn modal-close" id="close-reserve-btn" aria-label="Tutup reservasi">✕</button>
+      <h3 id="reserve-modal-title">Pesan meja</h3>
+      <p class="modal-sub">Pilih tanggal, jam, dan area. Meja kami tahan 15 menit.</p>
+      <form id="reserve-form" class="reserve-form">
+        <div class="form-group"><label for="res-name">Nama</label><input type="text" id="res-name" autocomplete="name" required /></div>
+        <div class="form-row">
+          <div class="form-group"><label for="res-date">Tanggal</label><input type="date" id="res-date" required /></div>
+          <div class="form-group"><label for="res-time">Jam</label><select id="res-time"><option>09:00 WIB</option><option>13:00 WIB</option><option>16:30 WIB</option><option>19:30 WIB</option></select></div>
+        </div>
+        <div class="form-group"><label for="res-area">Area</label><select id="res-area"><option>Slow Bar Counter (Dekat Barista)</option><option>Meja Kayu Jendela (Tenang &amp; Terang)</option><option>Roastery Viewing Lounge</option><option>Teras Teduh (Outdoor)</option></select></div>
+        <button type="submit" class="btn btn-primary btn-full">Konfirmasi reservasi</button>
+        <div class="form-feedback" id="reserve-feedback" role="status"></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

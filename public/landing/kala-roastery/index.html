@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kala Roastery · Roastery dan slow bar di Senopati</title>
+  <meta name="description" content="Roastery kecil dan slow bar di Jl. Suryo No. 48, Senopati. Biji disangrai setiap Selasa dan Jumat, diseduh di bar yang sama, dan dijual per 200 gram." />
+  <meta name="theme-color" content="#0e0c0a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand"><span class="brand-mark">KALA</span><span class="brand-sub">ROASTERY</span></a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="index.html" class="nav-link active" aria-current="page">Beranda</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="keahlian.html" class="nav-link">Keahlian</a>
+        <a href="ruang.html" class="nav-link">Ruang</a>
+        <a href="profil-rasa.html" class="nav-link">Profil Rasa</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="cart-btn" id="open-cart-btn" aria-label="Buka keranjang pesanan">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+        <button class="btn btn-primary btn-sm" id="open-reserve-btn">Pesan Meja</button>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Buka menu" aria-expanded="false" aria-controls="mobile-drawer"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-nav-links">
+      <a href="index.html" class="mobile-link">Beranda</a>
+      <a href="menu.html" class="mobile-link">Menu</a>
+      <a href="keahlian.html" class="mobile-link">Keahlian</a>
+      <a href="ruang.html" class="mobile-link">Ruang</a>
+      <a href="profil-rasa.html" class="mobile-link">Profil Rasa</a>
+      <button class="btn btn-primary mobile-reserve-trigger">Pesan meja</button>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-media-wrap">
+        <img id="hero-parallax-img" class="hero-bg" src="assets/hero-coffee.jpg" width="1376" height="768" fetchpriority="high" alt="Barista menuang air panas ke dripper V60 di bar kayu Kala Roastery" />
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <p class="hero-eyebrow">Roastery dan slow bar di Senopati, Jakarta</p>
+        <h1 class="hero-title">Kopi yang kami sangrai sendiri.</h1>
+        <p class="hero-subtitle">
+          Biji dari Gayo, Toraja, dan Guji kami sangrai setiap Selasa dan Jumat pagi di ruang kaca belakang bar, lalu kami seduh di bar yang sama. Mampir untuk secangkir, atau bawa pulang 200 gram.
+        </p>
+        <div class="hero-cta-group">
+          <a href="menu.html" class="btn btn-primary btn-lg">Lihat menu</a>
+          <button class="btn btn-ghost btn-lg" id="cta-reserve-btn">Pesan meja</button>
+        </div>
+      </div>
+
+      <div class="container">
+        <dl class="hero-facts">
+          <div>
+            <dt>Jam buka</dt>
+            <dd id="open-status">Sen–Jum 07.00–21.00, Sab–Min 08.00–22.00</dd>
+          </div>
+          <div>
+            <dt>Alamat</dt>
+            <dd>Jl. Suryo No. 48, Senopati</dd>
+          </div>
+          <div>
+            <dt>Sangrai berikutnya</dt>
+            <dd id="next-roast">Selasa dan Jumat pagi</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Biji minggu ini -->
+    <section class="beans-section" id="biji">
+      <div class="container">
+        <div class="beans-head reveal-on-scroll">
+          <h2 class="section-title">Yang sedang kami seduh minggu ini</h2>
+          <p>Tiga biji ini ada di grinder bar dan juga dijual per 200 gram. Kemasan yang Anda bawa pulang disangrai paling lama tujuh hari sebelumnya.</p>
+        </div>
+
+        <ul class="bean-list">
+          <li class="bean-row">
+            <div>
+              <span class="bean-region">Aceh Tengah</span>
+              <h3>Gayo Pantan Musara</h3>
+            </div>
+            <dl class="bean-specs">
+              <div><dt>Proses</dt><dd>Washed</dd></div>
+              <div><dt>Ketinggian</dt><dd>1.500–1.700 m</dd></div>
+              <div><dt>Sangrai</dt><dd>Light</dd></div>
+            </dl>
+            <p class="bean-notes">Melati, blackberry, gula tebu</p>
+            <div class="bean-buy">
+              <span class="bean-price">Rp 135.000 <small>/ 200 g</small></span>
+              <button class="add-cart-btn" data-name="Biji Gayo Pantan Musara 200 g" data-price="135000">+ Tambah</button>
+            </div>
+          </li>
+
+          <li class="bean-row">
+            <div>
+              <span class="bean-region">Tana Toraja</span>
+              <h3>Toraja Sapan</h3>
+            </div>
+            <dl class="bean-specs">
+              <div><dt>Proses</dt><dd>Giling basah</dd></div>
+              <div><dt>Ketinggian</dt><dd>1.600–1.900 m</dd></div>
+              <div><dt>Sangrai</dt><dd>Medium</dd></div>
+            </dl>
+            <p class="bean-notes">Cokelat hitam, cengkih, gula aren</p>
+            <div class="bean-buy">
+              <span class="bean-price">Rp 125.000 <small>/ 200 g</small></span>
+              <button class="add-cart-btn" data-name="Biji Toraja Sapan 200 g" data-price="125000">+ Tambah</button>
+            </div>
+          </li>
+
+          <li class="bean-row">
+            <div>
+              <span class="bean-region">Guji, Etiopia</span>
+              <h3>Hambela Natural</h3>
+            </div>
+            <dl class="bean-specs">
+              <div><dt>Proses</dt><dd>Natural</dd></div>
+              <div><dt>Ketinggian</dt><dd>1.900–2.200 m</dd></div>
+              <div><dt>Sangrai</dt><dd>Light</dd></div>
+            </dl>
+            <p class="bean-notes">Stroberi, bergamot, teh hitam</p>
+            <div class="bean-buy">
+              <span class="bean-price">Rp 185.000 <small>/ 200 g</small></span>
+              <button class="add-cart-btn" data-name="Biji Guji Hambela Natural 200 g" data-price="185000">+ Tambah</button>
+            </div>
+          </li>
+        </ul>
+
+        <p class="beans-foot">Mau digiling untuk alat seduh di rumah? Sebutkan alatnya ke barista saat mengambil pesanan.</p>
+      </div>
+    </section>
+
+    <!-- Proses: dari mesin sangrai ke cangkir -->
+    <section class="process-section" id="proses">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <h2 class="section-title">Dari mesin sangrai ke cangkir</h2>
+          <p class="section-desc">Semuanya terjadi di satu ruangan di Jl. Suryo. Berikut urutannya, dengan angka yang kami pakai setiap hari.</p>
+        </div>
+
+        <div class="scrolly-grid">
+          <div class="scrolly-sticky">
+            <div class="scrolly-frame">
+              <img class="scrolly-img active" data-step="0" src="assets/roast-beans.jpg" width="1264" height="848" loading="lazy" decoding="async" alt="Biji kopi yang baru keluar dari drum sangrai tembaga" />
+              <img class="scrolly-img" data-step="1" src="assets/pour-over.jpg" width="1200" height="896" loading="lazy" decoding="async" alt="Kopi menetes dari dripper ke server kaca" />
+              <img class="scrolly-img" data-step="2" src="assets/barista-craft.jpg" width="1264" height="848" loading="lazy" decoding="async" alt="Barista menuang susu ke cangkir espresso" />
+            </div>
+            <div class="scrolly-caption">
+              <strong id="scrolly-hud-title">Sangrai</strong>
+              <span id="scrolly-spec">5 kg · 10–12 menit</span>
+            </div>
+            <div class="hud-progress-bar" aria-hidden="true"><div class="hud-progress-fill" id="scrolly-progress" style="width: 33.3%"></div></div>
+          </div>
+
+          <div class="scrolly-steps">
+            <article class="scrolly-step is-active" data-step="0" data-title="Sangrai" data-spec="5 kg · 10–12 menit">
+              <img class="step-img" src="assets/roast-beans.jpg" width="1264" height="848" loading="lazy" decoding="async" alt="" />
+              <p class="step-label">Selasa dan Jumat, mulai 06.00</p>
+              <h3>Sangrai</h3>
+              <p>Mesin sangrai 5 kilogram kami ada di balik dinding kaca, di sebelah lounge. Satu batch butuh 10 sampai 12 menit, dan suhu serta waktunya kami catat supaya hasil minggu ini bisa dibandingkan dengan minggu lalu. Setelah itu biji didiamkan beberapa hari sampai gasnya keluar.</p>
+              <ul class="step-metrics">
+                <li><span>Kapasitas</span><strong>5 kg per batch</strong></li>
+                <li><span>Durasi</span><strong>10–12 menit</strong></li>
+                <li><span>Didiamkan</span><strong>5–14 hari</strong></li>
+              </ul>
+            </article>
+
+            <article class="scrolly-step" data-step="1" data-title="Seduh manual" data-spec="15 g : 240 ml · 93°C">
+              <img class="step-img" src="assets/pour-over.jpg" width="1200" height="896" loading="lazy" decoding="async" alt="" />
+              <p class="step-label">Di slow bar</p>
+              <h3>Seduh manual</h3>
+              <p>Untuk V60 dan Kalita kami pakai 15 gram kopi dan 240 ml air bersuhu 93°C. Airnya disaring sampai kandungan mineralnya sekitar 70 ppm. Kalau airnya terlalu keras, rasa buah di kopi light roast jadi tertutup.</p>
+              <ul class="step-metrics">
+                <li><span>Rasio</span><strong>15 g : 240 ml</strong></li>
+                <li><span>Suhu air</span><strong>93°C</strong></li>
+                <li><span>Waktu seduh</span><strong>± 3 menit</strong></li>
+              </ul>
+            </article>
+
+            <article class="scrolly-step" data-step="2" data-title="Espresso dan susu" data-spec="18 g → 36 g · 28 detik">
+              <img class="step-img" src="assets/barista-craft.jpg" width="1264" height="848" loading="lazy" decoding="async" alt="" />
+              <p class="step-label">Di bar espresso</p>
+              <h3>Espresso dan susu</h3>
+              <p>Satu shot ganda memakai 18 gram kopi dan keluar 36 gram dalam 27 sampai 30 detik. Susu kami panaskan sampai sekitar 60°C. Lebih panas dari itu, manis alami susunya mulai berkurang.</p>
+              <ul class="step-metrics">
+                <li><span>Dosis</span><strong>18 g → 36 g</strong></li>
+                <li><span>Waktu</span><strong>27–30 detik</strong></li>
+                <li><span>Suhu susu</span><strong>± 60°C</strong></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu singkat -->
+    <section class="home-menu" id="menu">
+      <div class="container home-menu-grid">
+        <figure class="home-menu-figure">
+          <div class="home-menu-photo">
+            <img src="assets/food-brunch.jpg" width="1200" height="896" loading="lazy" decoding="async" alt="Smoked beef sourdough tartine di piring hitam" />
+          </div>
+          <figcaption>Smoked beef sourdough tartine, Rp 72.000. Dapur tutup satu jam sebelum kami tutup.</figcaption>
+        </figure>
+
+        <div>
+          <h2 class="section-title">Yang paling sering dipesan</h2>
+          <p class="home-menu-lead">Pesan dari sini, bayar di kasir, lalu ambil di bar saat nama Anda dipanggil.</p>
+
+          <div class="menu-group">
+            <h3>Minuman</h3>
+            <ul class="menu-list">
+              <li>
+                <div><h4>Kala Velvet Oat</h4><p>Double ristretto, susu oat, gula aren asap</p></div>
+                <span class="price">Rp 46.000</span>
+                <button class="add-cart-btn" data-name="Kala Velvet Oat" data-price="46000">+ Tambah</button>
+              </li>
+              <li>
+                <div><h4>Gayo Pantan Musara V60</h4><p>Melati, blackberry, manis yang bersih</p></div>
+                <span class="price">Rp 48.000</span>
+                <button class="add-cart-btn" data-name="Gayo Pantan Musara V60" data-price="48000">+ Tambah</button>
+              </li>
+              <li>
+                <div><h4>Yuzu Espresso Tonic</h4><p>Espresso Guji, tonik, perasan yuzu</p></div>
+                <span class="price">Rp 49.000</span>
+                <button class="add-cart-btn" data-name="Yuzu Espresso Tonic" data-price="49000">+ Tambah</button>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu-group">
+            <h3>Makanan dan kue</h3>
+            <ul class="menu-list">
+              <li>
+                <div><h4>Smoked Beef Sourdough Tartine</h4><p>Sourdough fermentasi 24 jam, daging asap, herb butter</p></div>
+                <span class="price">Rp 72.000</span>
+                <button class="add-cart-btn" data-name="Smoked Beef Sourdough Tartine" data-price="72000">+ Tambah</button>
+              </li>
+              <li>
+                <div><h4>Kala Basque Burnt Cheesecake</h4><p>Tengahnya lembut, pinggirnya karamel</p></div>
+                <span class="price">Rp 52.000</span>
+                <button class="add-cart-btn" data-name="Kala Basque Burnt Cheesecake" data-price="52000">+ Tambah</button>
+              </li>
+              <li>
+                <div><h4>Kouign-Amann Sea Salt</h4><p>Pastry mentega berlapis, garam laut Bali</p></div>
+                <span class="price">Rp 38.000</span>
+                <button class="add-cart-btn" data-name="Kouign-Amann Sea Salt" data-price="38000">+ Tambah</button>
+              </li>
+            </ul>
+          </div>
+
+          <div class="home-menu-foot">
+            <a href="menu.html" class="btn btn-ghost">Buka menu lengkap</a>
+            <p>Brioche, flatbread jamur, dan tiramisu ada di sana.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ruang -->
+    <section class="home-space" id="ruang">
+      <div class="container">
+        <div class="home-space-photo reveal-on-scroll">
+          <img src="assets/cafe-interior.jpg" width="1376" height="768" loading="lazy" decoding="async" alt="Bar kayu oak dengan mesin espresso, lampu gantung, dan rak cangkir" />
+        </div>
+
+        <div class="home-space-grid">
+          <div class="home-space-intro">
+            <h2 class="section-title">Empat area, 34 kursi</h2>
+            <p>Datang sendiri untuk bekerja, atau berenam untuk mengobrol. Reservasi tidak wajib, tapi akhir pekan setelah pukul 10.00 biasanya penuh.</p>
+            <a href="ruang.html" class="text-link">Lihat foto tiap area</a>
+          </div>
+
+          <div>
+            <ul class="area-list">
+              <li>
+                <div><strong>Slow bar</strong><span>Duduk di depan barista seduh manual.</span></div>
+                <span class="area-seats">6 kursi</span>
+                <button class="btn btn-ghost btn-sm spot-reserve-btn" data-area="Slow Bar Counter (Dekat Barista)" aria-label="Pesan meja di slow bar">Pesan</button>
+              </li>
+              <li>
+                <div><strong>Meja jendela</strong><span>Cahaya pagi, colokan di setiap meja.</span></div>
+                <span class="area-seats">12 kursi</span>
+                <button class="btn btn-ghost btn-sm spot-reserve-btn" data-area="Meja Kayu Jendela (Tenang &amp; Terang)" aria-label="Pesan meja jendela">Pesan</button>
+              </li>
+              <li>
+                <div><strong>Lounge roastery</strong><span>Sofa di sebelah dinding kaca ruang sangrai.</span></div>
+                <span class="area-seats">4–6 orang</span>
+                <button class="btn btn-ghost btn-sm spot-reserve-btn" data-area="Roastery Viewing Lounge" aria-label="Pesan lounge roastery">Pesan</button>
+              </li>
+              <li>
+                <div><strong>Teras</strong><span>Terbuka, boleh membawa anjing.</span></div>
+                <span class="area-seats">10 kursi</span>
+                <button class="btn btn-ghost btn-sm spot-reserve-btn" data-area="Teras Teduh (Outdoor)" aria-label="Pesan meja di teras">Pesan</button>
+              </li>
+            </ul>
+            <p class="area-note">Meja kami tahan 15 menit dari jam reservasi. Setelah itu kami lepas untuk tamu yang datang langsung.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand"><span class="brand-mark">KALA</span><span class="brand-sub">ROASTERY</span></a>
+          <p>Roastery dan slow bar di Jl. Suryo No. 48, Senopati, Jakarta Selatan.</p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Halaman</h5>
+          <a href="menu.html">Menu</a>
+          <a href="keahlian.html">Keahlian</a>
+          <a href="ruang.html">Ruang</a>
+          <a href="profil-rasa.html">Profil rasa</a>
+        </div>
+
+        <div class="footer-col">
+          <h5>Jam buka</h5>
+          <p>Senin–Jumat, 07.00–21.00</p>
+          <p>Sabtu–Minggu, 08.00–22.00</p>
+          <p>Dapur tutup satu jam lebih awal.</p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Kabar biji baru</h5>
+          <p>Satu email setiap ada biji baru, kira-kira dua kali sebulan.</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" placeholder="email@anda.com" aria-label="Alamat email" required />
+            <button type="submit">Daftar</button>
+          </form>
+          <span class="form-feedback" id="newsletter-feedback" role="status"></span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Kala Roastery</span>
+        <div class="socials"><a href="#">Kembali ke atas</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ORDER CART DRAWER & RESERVATION MODAL -->
+  <aside class="drawer-backdrop" id="cart-drawer" aria-hidden="true">
+    <div class="drawer-panel">
+      <div class="drawer-header"><h3>Pesanan Anda</h3><button type="button" class="close-btn" id="close-cart-btn" aria-label="Tutup keranjang">✕</button></div>
+      <div class="drawer-body" id="cart-items"><p class="empty-cart">Belum ada pesanan.</p></div>
+      <div class="drawer-footer">
+        <div class="cart-total-row"><span>Total</span><strong id="cart-total">Rp 0</strong></div>
+        <button class="btn btn-primary btn-full" id="checkout-btn">Kirim pesanan ke bar</button>
+        <span class="form-feedback" id="checkout-feedback" role="status"></span>
+      </div>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="reserve-modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="reserve-modal-title">
+      <button type="button" class="close-btn modal-close" id="close-reserve-btn" aria-label="Tutup reservasi">✕</button>
+      <h3 id="reserve-modal-title">Pesan meja</h3>
+      <p class="modal-sub">Pilih tanggal, jam, dan area. Meja kami tahan 15 menit.</p>
+      <form id="reserve-form" class="reserve-form">
+        <div class="form-group"><label for="res-name">Nama</label><input type="text" id="res-name" autocomplete="name" required /></div>
+        <div class="form-row">
+          <div class="form-group"><label for="res-date">Tanggal</label><input type="date" id="res-date" required /></div>
+          <div class="form-group"><label for="res-time">Jam</label><select id="res-time"><option>09:00 WIB</option><option>13:00 WIB</option><option>16:30 WIB</option><option>19:30 WIB</option></select></div>
+        </div>
+        <div class="form-group"><label for="res-area">Area</label><select id="res-area"><option>Slow Bar Counter (Dekat Barista)</option><option>Meja Kayu Jendela (Tenang &amp; Terang)</option><option>Roastery Viewing Lounge</option><option>Teras Teduh (Outdoor)</option></select></div>
+        <button type="submit" class="btn btn-primary btn-full">Konfirmasi reservasi</button>
+        <div class="form-feedback" id="reserve-feedback" role="status"></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

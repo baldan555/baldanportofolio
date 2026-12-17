@@ -15,6 +15,8 @@ const eslintConfig = defineConfig([
     // Python training workspace (venv, raw data)
     "ml/**",
     "public/mediapipe/**",
+    // the landing-page collection: finished static builds (minified bundles), linted in their own projects
+    "public/landing/**",
   ]),
 ]);
 

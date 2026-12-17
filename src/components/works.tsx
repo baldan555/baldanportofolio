@@ -239,6 +239,25 @@ export function Works() {
         >
           Products, apps and bots that left the notebook and went to work.
         </motion.p>
+        {/* the landing-page collection: seven live concept sites in three levels (/landing) */}
+        <motion.div
+          initial={{ opacity: 0, y: 12 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8, ease, delay: 0.45 }}
+          className="mt-8"
+        >
+          <Link
+            href="/landing"
+            data-cursor="Open"
+            className="group inline-flex items-center gap-3 rounded-full border border-white/20 bg-white/[0.06] py-2.5 pr-5 pl-2.5 text-[15px] font-semibold text-white transition hover:bg-white hover:text-ink"
+          >
+            <span className="rounded-full bg-white px-2.5 py-1 font-mono text-[11px] font-semibold whitespace-nowrap text-ink transition group-hover:bg-ink group-hover:text-white">7 live</span>
+            <span className="whitespace-nowrap">Landing page collection</span>
+            <span className="hidden font-mono text-[12px] font-normal text-white/50 transition group-hover:text-ink/50 sm:inline">Basic · Advance · Ultimate</span>
+            <ArrowUpRight className="h-4 w-4 transition group-hover:rotate-45" />
+          </Link>
+        </motion.div>
       </div>
 
       <div ref={ref} className="relative">
